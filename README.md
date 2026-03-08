@@ -34,6 +34,11 @@ help with the setup:
 > Set up Symphony for my repository based on
 > https://github.com/openai/symphony/blob/main/elixir/README.md
 
+### Typeless macOS speech-to-text app (MVP)
+
+For ticket-driven prototyping, this repository also includes a minimal macOS
+speech-to-text app at [apps/typeless-macos](apps/typeless-macos/README.md).
+
 ---
 
 ## License
